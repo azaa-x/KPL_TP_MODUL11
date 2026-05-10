@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AljabarLibrary/AljabarLibrary.csproj" />
+  <Project Path="Main/Main.csproj" />
+</Solution>
